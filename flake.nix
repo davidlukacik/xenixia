@@ -12,6 +12,8 @@
             systems = [ "x86_64-linux" ];
 
             # future host files and aspects live here!
-            imports = [];
+            imports = [
+                ./aspects/core.nix
+            ];
         };
 }
