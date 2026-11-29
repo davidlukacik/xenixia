@@ -11,6 +11,16 @@
                     device = "/dev/disk/by-label/nixos";
                     fsType = "ext4";
                 };
+
+            home-manager.useGlobalPkgs = true;
+            home-manager.useUserPackages = true;
+            home-manager.users.dmluk = {
+                imports = [
+                    self.modules.homeManager.terminal
+                ];
+                home.stateVersion = "26.05";
+            };
+
             };
         ];
     };
