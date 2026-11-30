@@ -4,6 +4,7 @@
         modules = [
             self.modules.nixos.core
             self.modules.nixos.audio
+            self.modules.nixos.hardware
 
             {
                 networking.hostName = "nixBook";
