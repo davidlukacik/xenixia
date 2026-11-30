@@ -3,6 +3,8 @@
         system = "x86_64-linux";
         modules = [
             self.modules.nixos.core
+            self.modules.nixos.audio
+
             {
                 networking.hostName = "nixBook";
                 # temporary stubs for hardware free eval :)
