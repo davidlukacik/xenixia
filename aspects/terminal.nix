@@ -11,6 +11,8 @@
             defaultEditor = true;
         };
 
+        programs.yazi.enable = true;
+
         programs.zsh = {
             enable = true;
             enableCompletion = true;
