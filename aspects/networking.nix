@@ -6,10 +6,10 @@
         services.netbird.enable = true;
         programs.kdeconnect.enable = true;
 
-        users.users.dmluk.extraGroups = true;
+        users.users.dmluk.extraGroups = [ "networkmanager" ];
 
         environment.systemPackages = with pkgs; [
-
+            dnsutils mtr iw
         ];
     };
 }
