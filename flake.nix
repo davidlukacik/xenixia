@@ -22,6 +22,8 @@
                 ./aspects/terminal.nix
                 ./aspects/audio.nix
                 ./aspects/hardware.nix
+                ./aspects/networking.nix
+                ./aspects/boot.nix
             ];
         };
 }

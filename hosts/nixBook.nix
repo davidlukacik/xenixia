@@ -5,11 +5,12 @@
             self.modules.nixos.core
             self.modules.nixos.audio
             self.modules.nixos.hardware
+            self.modules.nixos.networking
+            self.modules.nixos.boot
 
             {
                 networking.hostName = "nixBook";
                 # temporary stubs for hardware free eval :)
-                boot.loader.systemd-boot.enable = true;
                 fileSystems."/" = {
                     device = "/dev/disk/by-label/nixos";
                     fsType = "ext4";
