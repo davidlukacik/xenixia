@@ -7,6 +7,7 @@
             self.modules.nixos.hardware
             self.modules.nixos.networking
             self.modules.nixos.boot
+            self.modules.nixos.desktop
 
             {
                 networking.hostName = "nixBook";

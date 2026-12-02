@@ -10,6 +10,12 @@
             url = "github:nix-community/home-manager";
             inputs.nixpkgs.follows = "nixpkgs";
         };
+
+        luciole = {
+            url = "github:noctalia-dev/luciole";
+            inputs.nixpkgs.follows = "nixpkgs";
+        };
+
     };
 
     outputs = inputs @ { flake-parts, ... }:
@@ -24,6 +30,7 @@
                 ./aspects/hardware.nix
                 ./aspects/networking.nix
                 ./aspects/boot.nix
+                ./aspects/desktop.nix
             ];
         };
 }
