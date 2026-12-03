@@ -24,6 +24,8 @@
 
             # future host files and aspects live here!
             imports = [
+                inputs.flake-parts.flakeModules.modules
+
                 ./aspects/core.nix
                 ./aspects/terminal.nix
                 ./aspects/audio.nix
@@ -31,6 +33,10 @@
                 ./aspects/networking.nix
                 ./aspects/boot.nix
                 ./aspects/desktop.nix
+
+                ./hosts/nixBook.nix
+                #./hosts/nixDesk.nix
+                #./hosts/incusSager.nix
             ];
         };
 }

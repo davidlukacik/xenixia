@@ -2,6 +2,9 @@
     flake.nixosConfigurations.nixBook = inputs.nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
         modules = [
+
+            inputs.home-manager.nixosModules.home-manager
+
             self.modules.nixos.core
             self.modules.nixos.audio
             self.modules.nixos.hardware
@@ -26,7 +29,7 @@
                 home.stateVersion = "26.05";
             };
 
-            };
+            }
         ];
     };
 }
