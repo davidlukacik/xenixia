@@ -4,6 +4,7 @@
         modules = [
 
             inputs.home-manager.nixosModules.home-manager
+            inputs.disko.nixosModules.disko
 
             self.modules.nixos.core
             self.modules.nixos.audio
@@ -12,13 +13,12 @@
             self.modules.nixos.boot
             self.modules.nixos.desktop
 
+            ../modules/disk-simple.nix
+
             {
                 networking.hostName = "nixBook";
-                # temporary stubs for hardware free eval :)
-                fileSystems."/" = {
-                    device = "/dev/disk/by-label/nixos";
-                    fsType = "ext4";
-                };
+                disko.devices.disk.main.device = "/dev/nvme0n1";
+
 
             home-manager.useGlobalPkgs = true;
             home-manager.useUserPackages = true;
