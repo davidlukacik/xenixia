@@ -3,7 +3,28 @@
         programs.zsh.enable = true;
     };
 
-    flake.modules.homeManager.terminal = { pkgs, ... }: {
+    flake.modules.homeManager.terminal = { config, pkgs, lib, ... }:
+      let
+
+        starshipLayout = (pkgs.formats.toml { }).generate "starship.toml" {
+          add_newline = false;
+          format = "$directory$git_branch$git_status$character";
+          character.success_symbol = "[λ](bold yellow)";
+          character.error_symbol = "[λ](bold red)";
+        };
+
+        starshipPath = "${config.xdg.stateHome}/starship.toml";
+      in {
+        programs.starship.enable = true;
+
+        home.sessionVariables.STARSHIP_CONFIG = starshipPath;
+        systemd.user.sessionVariables.STARSHIP_CONFIG = starshipPath;
+
+        home.activation.starshipConfig =
+          lib.hm.dag.entryAfter [ "writeBoundary" ] ''
+            run install -Dm644 ${starshipLayout} ${starshipPath}
+          '';
+
         programs.kitty.enable = true;
 
         programs.helix = {
@@ -22,14 +43,26 @@
             };
         };
 
-        programs.starship = {
+        programs.nh.enable = true;
+
+        programs.btop.enable = true;
+
+        programs.bat.enable = true;
+
+        programs.zoxide = {
+            enable = true;
+            enableZshIntegration = true;
+        };
+
+        programs.fzf = {
             enable = true;
             enableZshIntegration = true;
         };
 
         home.packages = with pkgs; [
-            nh
             alejandra
+            typst
+            bitwarden-cli
         ];
     };
 }
