@@ -21,6 +21,15 @@
             inputs.nixpkgs.follows = "nixpkgs";
         };
 
+        zen-browser = {
+            url = "github:youwen5/zen-browser-flake";
+            inputs.nixpkgs.follows = "nixpkgs";
+        };
+
+        nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
+
+        sonora.url = "github:sonorahq/sonora";
+
     };
 
     outputs = inputs @ { flake-parts, ... }:
@@ -38,6 +47,7 @@
                 ./aspects/networking.nix
                 ./aspects/boot.nix
                 ./aspects/desktop.nix
+                ./aspects/flatpak.nix
 
                 ./hosts/nixBook.nix
                 #./hosts/nixDesk.nix
