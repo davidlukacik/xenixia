@@ -13,6 +13,7 @@
             self.modules.nixos.boot
             self.modules.nixos.desktop
             self.modules.nixos.flatpak
+            self.modules.nixos.media
 
             ../modules/disk-simple.nix
 
