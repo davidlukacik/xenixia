@@ -14,6 +14,8 @@
             self.modules.nixos.desktop
             self.modules.nixos.flatpak
             self.modules.nixos.media
+            self.modules.nixos.unfree
+            self.modules.nixos.communication
 
             ../modules/disk-simple.nix
 

@@ -49,6 +49,9 @@
                 ./aspects/desktop.nix
                 ./aspects/flatpak.nix
                 ./aspects/media.nix
+                ./aspects/unfree.nix
+                ./aspects/communication.nix
+
 
                 ./hosts/nixBook.nix
                 #./hosts/nixDesk.nix

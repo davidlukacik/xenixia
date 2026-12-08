@@ -9,7 +9,7 @@
             onCalendar = "weekly";
         };
         uninstallUnmanaged = false;
-        packages = [ "com.github.tchx84.Flatseal" ];
+        packages = [ "com.github.tchx84.Flatseal" "io.github.kolunmi.Bazaar" ];
     };
   };
 }
