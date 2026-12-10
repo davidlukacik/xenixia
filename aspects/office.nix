@@ -5,6 +5,7 @@
             super-productivity
             thunderbird
             libreoffice
+            inputs.lux.packages.${pkgs.stdenv.hostPlatform.system}.lux-desktop
         ];
     };
 }

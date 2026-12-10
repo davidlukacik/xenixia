@@ -53,6 +53,24 @@
         "type": "github"
       }
     },
+    "flake-utils": {
+      "inputs": {
+        "systems": "systems"
+      },
+      "locked": {
+        "lastModified": 1794427683,
+        "narHash": "sha256-o7ey9gEilsxaifqJWnBDlYSKbNWYQYtKwDyXeZU2kaU=",
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "rev": "cd489559845d81f673a12885576016c65cbe9363",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "type": "github"
+      }
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -91,6 +109,27 @@
         "owner": "noctalia-dev",
         "repo": "luciole",
         "type": "github"
+      }
+    },
+    "lux": {
+      "inputs": {
+        "flake-utils": "flake-utils",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796580197,
+        "narHash": "sha256-7BoZEtS3tmCHilmD4wnh9OR+J0fYqpGhwRWxVdOwSKk=",
+        "ref": "refs/heads/main",
+        "rev": "b8dea5cef33a7481932bc7ae53e8a97e153613a8",
+        "revCount": 20,
+        "type": "git",
+        "url": "ssh://git@github.com/davidlukacik/lux"
+      },
+      "original": {
+        "type": "git",
+        "url": "ssh://git@github.com/davidlukacik/lux"
       }
     },
     "nix-flatpak": {
@@ -162,6 +201,7 @@
         "flake-parts": "flake-parts",
         "home-manager": "home-manager",
         "luciole": "luciole",
+        "lux": "lux",
         "nix-flatpak": "nix-flatpak",
         "nixpkgs": "nixpkgs",
         "sonora": "sonora",
@@ -206,6 +246,21 @@
       "original": {
         "owner": "sonorahq",
         "repo": "sonora",
+        "type": "github"
+      }
+    },
+    "systems": {
+      "locked": {
+        "lastModified": 1791244623,
+        "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "repo": "default",
         "type": "github"
       }
     },

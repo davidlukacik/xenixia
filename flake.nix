@@ -26,6 +26,11 @@
             inputs.nixpkgs.follows = "nixpkgs";
         };
 
+        lux = {
+            url = "git+ssh://git@github.com/davidlukacik/lux";
+            inputs.nixpkgs.follows = "nixpkgs";
+        };
+
         nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
 
         sonora.url = "github:sonorahq/sonora";
