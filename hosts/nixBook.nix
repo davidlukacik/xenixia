@@ -17,6 +17,7 @@
             self.modules.nixos.unfree
             self.modules.nixos.communication
             self.modules.nixos.office
+            self.modules.nixos.study
 
             ../modules/disk-simple.nix
 

@@ -57,6 +57,7 @@
                 ./aspects/unfree.nix
                 ./aspects/communication.nix
                 ./aspects/office.nix
+                ./aspects/study.nix
 
 
                 ./hosts/nixBook.nix
