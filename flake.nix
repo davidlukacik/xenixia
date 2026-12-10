@@ -58,7 +58,7 @@
                 ./aspects/communication.nix
                 ./aspects/office.nix
                 ./aspects/study.nix
-
+                ./aspects/utilities.nix
 
                 ./hosts/nixBook.nix
                 #./hosts/nixDesk.nix
