@@ -19,6 +19,7 @@
             self.modules.nixos.office
             self.modules.nixos.study
             self.modules.nixos.utilities
+            self.modules.nixos.browsers
 
             ../modules/disk-simple.nix
 

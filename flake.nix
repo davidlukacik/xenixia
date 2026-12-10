@@ -26,6 +26,11 @@
             inputs.nixpkgs.follows = "nixpkgs";
         };
 
+        helium = {
+            url = "github:/oxcl/nix-flake-helium-browser";
+            inputs.nixpkgs.follows = "nixpkgs";
+        };
+
         lux = {
             url = "git+ssh://git@github.com/davidlukacik/lux";
             inputs.nixpkgs.follows = "nixpkgs";
@@ -59,6 +64,7 @@
                 ./aspects/office.nix
                 ./aspects/study.nix
                 ./aspects/utilities.nix
+                ./aspects/browsers.nix
 
                 ./hosts/nixBook.nix
                 #./hosts/nixDesk.nix
