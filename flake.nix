@@ -66,6 +66,7 @@
                 ./aspects/utilities.nix
                 ./aspects/browsers.nix
                 ./aspects/dev.nix
+                ./aspects/creative.nix
 
                 ./hosts/nixBook.nix
                 #./hosts/nixDesk.nix

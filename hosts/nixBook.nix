@@ -21,6 +21,7 @@
             self.modules.nixos.utilities
             self.modules.nixos.browsers
             self.modules.nixos.dev
+            self.modules.nixos.creative
 
             ../modules/disk-simple.nix
 
