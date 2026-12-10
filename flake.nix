@@ -32,7 +32,7 @@
         };
 
         lux = {
-            url = "git+ssh://git@github.com/davidlukacik/lux";
+            url = "git+ssh://git@github.com/dlukacik/lux";
             inputs.nixpkgs.follows = "nixpkgs";
         };
 
@@ -65,6 +65,7 @@
                 ./aspects/study.nix
                 ./aspects/utilities.nix
                 ./aspects/browsers.nix
+                ./aspects/dev.nix
 
                 ./hosts/nixBook.nix
                 #./hosts/nixDesk.nix

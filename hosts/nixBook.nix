@@ -20,6 +20,7 @@
             self.modules.nixos.study
             self.modules.nixos.utilities
             self.modules.nixos.browsers
+            self.modules.nixos.dev
 
             ../modules/disk-simple.nix
 

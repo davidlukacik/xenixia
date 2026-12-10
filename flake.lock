@@ -145,11 +145,11 @@
         "rev": "b8dea5cef33a7481932bc7ae53e8a97e153613a8",
         "revCount": 20,
         "type": "git",
-        "url": "ssh://git@github.com/davidlukacik/lux"
+        "url": "ssh://git@github.com/dlukacik/lux"
       },
       "original": {
         "type": "git",
-        "url": "ssh://git@github.com/davidlukacik/lux"
+        "url": "ssh://git@github.com/dlukacik/lux"
       }
     },
     "nix-flatpak": {
